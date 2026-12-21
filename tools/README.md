@@ -15,7 +15,9 @@ assistant and ask whether it's safe, before running it.
   request* for its vendor, then prints the raw reply. These are the same public,
   reverse-engineered requests used by
   [HeadsetControl](https://github.com/Sapd/HeadsetControl). They ask the headset
-  for its charge level. They do not change any setting on it.
+  for its charge level. They do not change any setting on it. For headsets
+  whose protocol names one specific HID collection (Audeze Maxwell), only that
+  collection is opened.
 
 ## What it will not do
 
@@ -36,7 +38,11 @@ pip install hidapi
 python headset-probe.py                     # list devices
 python headset-probe.py --probe 1038:12AD   # probe one device (hex VID:PID)
 python headset-probe.py --probe 1038:12AD --out probe.txt
+python headset-probe.py --probe 3329:4b19   # Audeze Maxwell
 ```
+
+Audeze owners: close the Audeze HQ app first. It talks to the same dongle and
+can take the reply before the tool sees it.
 
 Have the headset powered on and connected through its USB dongle (not
 Bluetooth). Then open a **Headset battery badge issue** on the main repo and

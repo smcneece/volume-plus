@@ -1,6 +1,6 @@
 {
 	"Name": "Volume+",
-	"Description": "适用于 Stream Deck 触摸屏的音量旋钮、麦克风控制、时钟和计时器，每个都显示大写锁定、游戏模式和无线耳机电量状态徽章。专为内置 Stream Deck 的键盘（如 Corsair Galleon 100 SD）打造的 Volume Controller 替代品，弥补了大写锁定指示灯的缺失。单色主题，十种表盘，包括翻页、7 段、14 段和点阵 LED 风格。仅支持 Windows。",
+	"Description": "适用于 Stream Deck 触摸屏的音量旋钮、麦克风控制、时钟、计时器和秒表，每个都显示大写锁定、游戏模式和无线耳机电量状态徽章。专为内置 Stream Deck 的键盘（如 Corsair Galleon 100 SD）打造的 Volume Controller 替代品，弥补了大写锁定指示灯的缺失。单色主题，十种表盘，包括翻页、7 段、14 段和点阵 LED 风格。支持 Windows 和 macOS。",
 	"com.megacity.volumeplus.dial": {
 		"Name": "音量",
 		"Tooltip": "调节输出设备的音量，并在触摸屏上显示大写锁定徽章。",
@@ -46,6 +46,18 @@
 			}
 		}
 	},
+	"com.megacity.volumeplus.stopwatch": {
+		"Name": "秒表",
+		"Tooltip": "适用于触摸屏的秒表，并显示大写锁定和游戏模式徽章。",
+		"Encoder": {
+			"TriggerDescription": {
+				"Rotate": "重置（暂停时）",
+				"Push": "开始 / 暂停",
+				"Touch": "开始 / 暂停",
+				"LongTouch": "重置"
+			}
+		}
+	},
 	"Localization": {
 		"common": {
 			"muted": "已静音",
@@ -86,6 +98,7 @@
 			"sound": "声音",
 			"groupAlarms": "Windows 闹钟",
 			"groupRingtones": "Windows 铃声",
+			"groupMacSounds": "macOS 声音",
 			"file": "文件",
 			"playback": "播放",
 			"repeat": "重复直到关闭",
@@ -121,6 +134,10 @@
 			"ring9": "铃声 9",
 			"ring10": "铃声 10"
 		},
+		"stopwatch": {
+			"caption": "秒表",
+			"controlsHelp": "按下或轻触以开始和暂停。暂停时转动旋钮可重置。在按键上，长按可重置。"
+		},
 		"badges": {
 			"label": "徽章",
 			"capsLock": "大写锁定",
@@ -131,7 +148,8 @@
 			"off": "关闭",
 			"headsetHelp": "显示无线耳机的电量百分比。",
 			"gameModeHelp": "自动：当 Stream Deck 页面上有 Corsair“Game Mode”操作时显示。",
-			"headsetDetected": "已检测到 {name}。"
+			"headsetDetected": "已检测到 {name}。",
+			"headsetWindowsOnly": "目前仅支持 Windows，Mac 支持即将推出。"
 		},
 		"clock": {
 			"face": "表盘",

@@ -1,0 +1,188 @@
+{
+	"Name": "Volume+",
+	"Description": "Un réglage du volume, une commande de microphone, une horloge, un minuteur et un chronomètre pour l'écran tactile de votre Stream Deck, chacun avec des indicateurs de verrouillage des majuscules, de mode jeu et de batterie du casque sans fil. Un remplacement de Volume Controller pour les claviers dotés d'un Stream Deck intégré, comme le Corsair Galleon 100 SD, où le voyant de verrouillage des majuscules a disparu. Thème monochrome et dix cadrans d'horloge, dont l'horloge à volets et les styles LED à 7 segments, à 14 segments et à matrice de points. Pour Windows et macOS.",
+	"com.megacity.volumeplus.dial": {
+		"Name": "Volume",
+		"Tooltip": "Règle le volume d'un périphérique de sortie, avec un indicateur de verrouillage des majuscules sur l'écran tactile.",
+		"Encoder": {
+			"TriggerDescription": {
+				"Rotate": "Régler le volume",
+				"Push": "Couper / rétablir le son",
+				"Touch": "Couper / rétablir le son"
+			}
+		}
+	},
+	"com.megacity.volumeplus.mic": {
+		"Name": "Microphone",
+		"Tooltip": "Règle le volume d'un périphérique d'entrée, avec des indicateurs de verrouillage des majuscules et de mode jeu.",
+		"Encoder": {
+			"TriggerDescription": {
+				"Rotate": "Régler le volume du micro",
+				"Push": "Couper / rétablir le son",
+				"Touch": "Couper / rétablir le son"
+			}
+		}
+	},
+	"com.megacity.volumeplus.clock": {
+		"Name": "Horloge",
+		"Tooltip": "Une horloge pour l'écran tactile, avec des indicateurs de verrouillage des majuscules et de mode jeu.",
+		"Encoder": {
+			"TriggerDescription": {
+				"Rotate": "Changer de cadran",
+				"Push": "Basculer 12 / 24 h",
+				"Touch": "Basculer 12 / 24 h"
+			}
+		}
+	},
+	"com.megacity.volumeplus.timer": {
+		"Name": "Minuteur",
+		"Tooltip": "Un minuteur avec sonnerie d'alarme, avec des indicateurs de verrouillage des majuscules et de mode jeu.",
+		"Encoder": {
+			"TriggerDescription": {
+				"Rotate": "Régler la durée",
+				"Push": "Démarrer / pause (maintenir : réinitialiser)",
+				"Touch": "Démarrer / pause",
+				"LongTouch": "Réinitialiser"
+			}
+		}
+	},
+	"com.megacity.volumeplus.stopwatch": {
+		"Name": "Chronomètre",
+		"Tooltip": "Un chronomètre pour l'écran tactile, avec des indicateurs de verrouillage des majuscules et de mode jeu.",
+		"Encoder": {
+			"TriggerDescription": {
+				"Rotate": "Réinitialiser (en pause)",
+				"Push": "Démarrer / pause",
+				"Touch": "Démarrer / pause",
+				"LongTouch": "Réinitialiser"
+			}
+		}
+	},
+	"Localization": {
+		"common": {
+			"muted": "Muet",
+			"mutedCaps": "MUET",
+			"defaultDevice": "Périphérique par défaut",
+			"device": "Périphérique",
+			"action": "Action",
+			"stepSize": "Pas",
+			"color": "Couleur",
+			"refreshRate": "Actualisation",
+			"refreshFast": "Rapide (0,25 s)",
+			"refreshNormal": "Normale (0,5 s)",
+			"refreshRelaxed": "Lente (1 s)",
+			"refreshSaver": "Économie de batterie (2 s)",
+			"background": "Arrière-plan",
+			"none": "Aucun",
+			"transparent": "Transparent",
+			"solidDark": "Sombre uni",
+			"backgroundHelp": "Transparent laisse apparaître l'image d'arrière-plan de la touche.",
+			"volume": "Volume"
+		},
+		"volume": {
+			"defaultTitle": "Volume",
+			"action": "Régler le volume de sortie"
+		},
+		"mic": {
+			"defaultTitle": "Microphone",
+			"defaultDevice": "Microphone par défaut",
+			"action": "Régler le volume d'entrée"
+		},
+		"timer": {
+			"caption": "Minuteur",
+			"paused": "En pause",
+			"timesUp": "Terminé !",
+			"duration": "Durée",
+			"dialStep": "Pas de la molette",
+			"controls": "Commandes",
+			"sound": "Son",
+			"groupAlarms": "Alarmes Windows",
+			"groupRingtones": "Sonneries Windows",
+			"groupMacSounds": "Sons macOS",
+			"file": "Fichier",
+			"playback": "Lecture",
+			"repeat": "Répéter jusqu'à l'arrêt",
+			"step5s": "5 secondes",
+			"step10s": "10 secondes",
+			"step30s": "30 secondes",
+			"step1m": "1 minute",
+			"step5m": "5 minutes",
+			"alarm1": "Alarme 1",
+			"alarm2": "Alarme 2",
+			"alarm3": "Alarme 3",
+			"alarm4": "Alarme 4",
+			"alarm5": "Alarme 5",
+			"alarm6": "Alarme 6",
+			"alarm7": "Alarme 7",
+			"alarm8": "Alarme 8",
+			"alarm9": "Alarme 9",
+			"alarm10": "Alarme 10",
+			"ring1": "Sonnerie 1",
+			"ring2": "Sonnerie 2",
+			"ring3": "Sonnerie 3",
+			"ring4": "Sonnerie 4",
+			"ring5": "Sonnerie 5",
+			"ring6": "Sonnerie 6",
+			"ring7": "Sonnerie 7",
+			"ring8": "Sonnerie 8",
+			"ring9": "Sonnerie 9",
+			"ring10": "Sonnerie 10",
+			"customFile": "Votre propre fichier…",
+			"durationHelp": "Minutes (5), M:SS ou H:MM:SS. Avec une molette, tournez-la pour régler la durée.",
+			"controlsHelp": "Appuyez ou touchez pour démarrer et mettre en pause. Maintenez pour réinitialiser. Quand il sonne, appuyez de nouveau pour l'arrêter.",
+			"fileHelp": "Un fichier MP3 ou WAV.",
+			"repeatHelp": "Les répétitions s'arrêtent d'elles-mêmes au bout d'une minute.",
+			"preview": "Écouter"
+		},
+		"stopwatch": {
+			"caption": "Chronomètre",
+			"controlsHelp": "Appuyez ou touchez pour démarrer et mettre en pause. En pause, tournez la molette pour réinitialiser. Sur une touche, maintenez pour réinitialiser."
+		},
+		"badges": {
+			"label": "Indicateurs",
+			"capsLock": "Verr. Maj",
+			"headsetBattery": "Batterie du casque",
+			"gameMode": "Mode jeu",
+			"auto": "Automatique",
+			"always": "Toujours",
+			"off": "Désactivé",
+			"headsetHelp": "Affiche le % de charge d'un casque sans fil.",
+			"gameModeHelp": "En Automatique, il s'affiche quand une action «Game Mode» de Corsair se trouve sur une page du Stream Deck.",
+			"headsetDetected": "{name} détecté.",
+			"headsetWindowsOnly": "Pour l'instant sous Windows uniquement ; la prise en charge du Mac arrive."
+		},
+		"clock": {
+			"face": "Cadran",
+			"groupDigital": "Numérique",
+			"groupAnalog": "Analogique",
+			"format": "Format",
+			"hour24": "24 heures",
+			"seconds": "Secondes",
+			"date": "Date",
+			"timeZone": "Fuseau horaire",
+			"timeZonePlaceholder": "Cet ordinateur",
+			"secondHand": "Trotteuse",
+			"cardColor": "Couleur des volets",
+			"faceBig": "Grand",
+			"faceBigDate": "Grand + date",
+			"faceDayRing": "Anneau du jour",
+			"faceFlip": "Horloge à volets",
+			"faceSeg7": "7 segments",
+			"faceSeg14": "14 segments",
+			"faceDotMatrix": "Matrice de points",
+			"faceClassic": "Classique",
+			"faceMinimal": "Minimaliste",
+			"faceAnalogDigital": "+ numérique",
+			"dateDow": "lun.",
+			"dateDowMd": "lun. 5 janv.",
+			"dateMd": "5 janv.",
+			"dateMdy": "5 janv. 2026",
+			"dateDmy": "05/01/2026",
+			"faceHelp": "Avec une molette, tournez-la pour changer de cadran.",
+			"dateHelp": "Utilisée par les cadrans «Grand + date», «14 segments», «Matrice de points» et «+ numérique».",
+			"timeZoneHelp": "Un nom IANA : America/New_York, Europe/London, Asia/Tokyo, UTC. Laissez vide pour utiliser le fuseau de cet ordinateur. Sur un cadran, la ville s'affiche aussi en légende (saisissez un Titre pour la remplacer).",
+			"secondHandHelp": "Cadrans analogiques avec les secondes activées. Choisissez votre couleur d'accentuation pour un rendu monochrome.",
+			"cardColorHelp": "L'arrière-plan des volets du cadran d'horloge à volets. La couleur ci-dessus est celle des chiffres."
+		}
+	}
+}

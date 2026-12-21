@@ -1,0 +1,188 @@
+{
+	"Name": "Volume+",
+	"Description": "Stream Deck 터치 디스플레이용 볼륨 다이얼, 마이크 컨트롤, 시계, 타이머, 스톱워치입니다. 각각 Caps Lock, 게임 모드, 무선 헤드셋 배터리 상태 배지를 표시할 수 있습니다. Corsair Galleon 100 SD처럼 Stream Deck이 내장되어 Caps Lock 표시등이 없는 키보드를 위한 Volume Controller 대체 플러그인입니다. 단색 테마와 플립 시계, 7세그먼트, 14세그먼트, 도트 매트릭스 LED 스타일을 포함한 10가지 시계 화면을 제공합니다. Windows와 macOS에서 사용할 수 있습니다.",
+	"com.megacity.volumeplus.dial": {
+		"Name": "볼륨",
+		"Tooltip": "출력 장치의 볼륨을 조절하고, 터치 디스플레이에 Caps Lock 배지를 표시합니다.",
+		"Encoder": {
+			"TriggerDescription": {
+				"Rotate": "볼륨 조절",
+				"Push": "음소거 / 해제",
+				"Touch": "음소거 / 해제"
+			}
+		}
+	},
+	"com.megacity.volumeplus.mic": {
+		"Name": "마이크",
+		"Tooltip": "입력 장치의 볼륨을 조절하고, Caps Lock과 게임 모드 배지를 표시합니다.",
+		"Encoder": {
+			"TriggerDescription": {
+				"Rotate": "마이크 볼륨 조절",
+				"Push": "음소거 / 해제",
+				"Touch": "음소거 / 해제"
+			}
+		}
+	},
+	"com.megacity.volumeplus.clock": {
+		"Name": "시계",
+		"Tooltip": "터치 디스플레이용 시계이며, Caps Lock과 게임 모드 배지를 표시합니다.",
+		"Encoder": {
+			"TriggerDescription": {
+				"Rotate": "시계 화면 변경",
+				"Push": "12 / 24시간제 전환",
+				"Touch": "12 / 24시간제 전환"
+			}
+		}
+	},
+	"com.megacity.volumeplus.timer": {
+		"Name": "타이머",
+		"Tooltip": "알람 소리가 있는 카운트다운 타이머이며, Caps Lock과 게임 모드 배지를 표시합니다.",
+		"Encoder": {
+			"TriggerDescription": {
+				"Rotate": "시간 설정",
+				"Push": "시작 / 일시정지 (길게 누르기: 초기화)",
+				"Touch": "시작 / 일시정지",
+				"LongTouch": "초기화"
+			}
+		}
+	},
+	"com.megacity.volumeplus.stopwatch": {
+		"Name": "스톱워치",
+		"Tooltip": "터치 디스플레이용 스톱워치이며, Caps Lock과 게임 모드 배지를 표시합니다.",
+		"Encoder": {
+			"TriggerDescription": {
+				"Rotate": "초기화 (일시정지 중)",
+				"Push": "시작 / 일시정지",
+				"Touch": "시작 / 일시정지",
+				"LongTouch": "초기화"
+			}
+		}
+	},
+	"Localization": {
+		"common": {
+			"muted": "음소거됨",
+			"mutedCaps": "음소거",
+			"defaultDevice": "기본 장치",
+			"device": "장치",
+			"action": "동작",
+			"stepSize": "단계 크기",
+			"color": "색상",
+			"refreshRate": "새로 고침 간격",
+			"refreshFast": "빠름 (0.25초)",
+			"refreshNormal": "보통 (0.5초)",
+			"refreshRelaxed": "느림 (1초)",
+			"refreshSaver": "절전 (2초)",
+			"background": "배경",
+			"none": "없음",
+			"transparent": "투명",
+			"solidDark": "단색 어두움",
+			"backgroundHelp": "'투명'을 선택하면 키의 배경 이미지가 비쳐 보입니다.",
+			"volume": "볼륨"
+		},
+		"volume": {
+			"defaultTitle": "볼륨",
+			"action": "출력 볼륨 조절"
+		},
+		"mic": {
+			"defaultTitle": "마이크",
+			"defaultDevice": "기본 마이크",
+			"action": "입력 볼륨 조절"
+		},
+		"timer": {
+			"caption": "타이머",
+			"paused": "일시정지됨",
+			"timesUp": "시간 종료!",
+			"duration": "시간",
+			"dialStep": "다이얼 단계",
+			"controls": "조작",
+			"sound": "소리",
+			"groupAlarms": "Windows 알람",
+			"groupRingtones": "Windows 벨소리",
+			"groupMacSounds": "macOS 사운드",
+			"file": "파일",
+			"playback": "재생",
+			"repeat": "끌 때까지 반복",
+			"step5s": "5초",
+			"step10s": "10초",
+			"step30s": "30초",
+			"step1m": "1분",
+			"step5m": "5분",
+			"alarm1": "알람 1",
+			"alarm2": "알람 2",
+			"alarm3": "알람 3",
+			"alarm4": "알람 4",
+			"alarm5": "알람 5",
+			"alarm6": "알람 6",
+			"alarm7": "알람 7",
+			"alarm8": "알람 8",
+			"alarm9": "알람 9",
+			"alarm10": "알람 10",
+			"ring1": "벨소리 1",
+			"ring2": "벨소리 2",
+			"ring3": "벨소리 3",
+			"ring4": "벨소리 4",
+			"ring5": "벨소리 5",
+			"ring6": "벨소리 6",
+			"ring7": "벨소리 7",
+			"ring8": "벨소리 8",
+			"ring9": "벨소리 9",
+			"ring10": "벨소리 10",
+			"customFile": "내 파일…",
+			"durationHelp": "분 (5), M:SS 또는 H:MM:SS. 다이얼에서는 노브를 돌려 설정합니다.",
+			"controlsHelp": "누르거나 탭하면 시작하고 일시정지합니다. 길게 누르면 초기화합니다. 울리는 동안 다시 누르면 꺼집니다.",
+			"fileHelp": "MP3 또는 WAV 파일입니다.",
+			"repeatHelp": "반복 재생은 1분 후에 저절로 멈춥니다.",
+			"preview": "미리 듣기"
+		},
+		"stopwatch": {
+			"caption": "스톱워치",
+			"controlsHelp": "누르거나 탭하면 시작하고 일시정지합니다. 일시정지 중에 노브를 돌리면 초기화합니다. 키에서는 길게 누르면 초기화합니다."
+		},
+		"badges": {
+			"label": "배지",
+			"capsLock": "Caps Lock",
+			"headsetBattery": "헤드셋 배터리",
+			"gameMode": "게임 모드",
+			"auto": "자동",
+			"always": "항상",
+			"off": "끔",
+			"headsetHelp": "무선 헤드셋의 충전 상태(%)를 표시합니다.",
+			"gameModeHelp": "'자동'은 Corsair의 “Game Mode” 동작이 Stream Deck 페이지에 있을 때 표시합니다.",
+			"headsetDetected": "{name}을(를) 감지했습니다.",
+			"headsetWindowsOnly": "현재는 Windows에서만 지원되며, Mac 지원은 곧 제공됩니다."
+		},
+		"clock": {
+			"face": "시계 화면",
+			"groupDigital": "디지털",
+			"groupAnalog": "아날로그",
+			"format": "형식",
+			"hour24": "24시간제",
+			"seconds": "초",
+			"date": "날짜",
+			"timeZone": "시간대",
+			"timeZonePlaceholder": "이 컴퓨터",
+			"secondHand": "초침",
+			"cardColor": "카드 색상",
+			"faceBig": "큰 숫자",
+			"faceBigDate": "큰 숫자 + 날짜",
+			"faceDayRing": "하루 링",
+			"faceFlip": "플립 시계",
+			"faceSeg7": "7세그먼트",
+			"faceSeg14": "14세그먼트",
+			"faceDotMatrix": "도트 매트릭스",
+			"faceClassic": "클래식",
+			"faceMinimal": "미니멀",
+			"faceAnalogDigital": "+ 디지털",
+			"dateDow": "월",
+			"dateDowMd": "1월 5일 (월)",
+			"dateMd": "1월 5일",
+			"dateMdy": "2026년 1월 5일",
+			"dateDmy": "2026. 01. 05.",
+			"faceHelp": "다이얼에서는 노브를 돌려 시계 화면을 바꿉니다.",
+			"dateHelp": "“큰 숫자 + 날짜”, “14세그먼트”, “도트 매트릭스”, “+ 디지털” 화면에서 사용됩니다.",
+			"timeZoneHelp": "IANA 이름을 입력하세요(America/New_York, Europe/London, Asia/Tokyo, UTC 등). 비워 두면 이 컴퓨터의 시간대를 사용합니다. 다이얼에서는 도시 이름이 캡션으로도 표시됩니다(제목을 입력하면 대체됩니다).",
+			"secondHandHelp": "초 표시가 켜진 아날로그 화면에서 사용합니다. 강조 색상과 같게 하면 단색 느낌이 납니다.",
+			"cardColorHelp": "플립 시계 화면의 카드 배경색입니다. 위의 색상은 숫자 색입니다."
+		}
+	}
+}

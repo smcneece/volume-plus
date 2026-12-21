@@ -63,6 +63,7 @@ VENDOR_NAMES = {
     0x03F0: "HP (HyperX)",
     0x1B1C: "Corsair",
     0x046D: "Logitech",
+    0x3329: "Audeze",
 }
 
 # Documented battery requests, keyed by vendor id. Each entry:
@@ -126,7 +127,101 @@ KNOWN_REQUESTS = {
             "note": "level at reply[3], direct 0-100 (only meaningful if not charging)",
         },
     ],
+    # Audeze Maxwell / Maxwell 2. Not a one-shot write+read like the others: the
+    # reply has to be polled with "get input report", so it has its own routine
+    # (probe_audeze_maxwell below). Only the vendor-defined collection is used.
+    0x3329: [
+        {
+            "label": "Audeze Maxwell battery  D6 0C 00",
+            "kind": "audeze_maxwell",
+            "usage_page": 0xFF13,
+            "note": "result message 05 5D .. D6 0C 00 00 <percent>; percent is message byte 8",
+        },
+    ],
 }
+
+# ---------------------------------------------------------------------------
+# Audeze Maxwell framing (facts from HeadsetControl's Maxwell notes).
+#
+# Output report (62 bytes):  06 <fragment length> 80 <fragment...> zero padding
+#   0x80 routes the message through the dongle to the headset.
+# Input report  (62 bytes):  07 <fragment length> <route> <fragment...>
+#   A fragment length of 0 means "nothing new yet"; the rest is stale padding.
+# Fragments join into a stream of messages:  05 <type> <body length, 2 bytes LE> <body>
+#   type 5A = request, 5B = acknowledgement, 5D = result.
+# Battery: request body D6 0C 00. The 5B ack is D6 0C <status> (00 = ok), then
+#   the 5D result D6 0C 00 00 <percent>. The headset sends nothing while it's off.
+# ---------------------------------------------------------------------------
+MAXWELL_REPORT_LEN = 62
+MAXWELL_OUT_ID = 0x06
+MAXWELL_IN_ID = 0x07
+MAXWELL_ROUTE_HEADSET = 0x80
+MAXWELL_POLL_S = 0.05   # the Audeze app waits ~50 ms between polls; so do we
+MAXWELL_WAIT_S = 1.5    # the headset normally answers within ~60-120 ms
+MAXWELL_ATTEMPTS = 2    # the Audeze app can grab a reply meant for us, so ask twice
+
+
+def maxwell_battery_report():
+    body = [0xD6, 0x0C, 0x00]
+    message = [0x05, 0x5A, len(body) & 0xFF, len(body) >> 8] + body
+    report = [MAXWELL_OUT_ID, len(message), MAXWELL_ROUTE_HEADSET] + message
+    return report + [0x00] * (MAXWELL_REPORT_LEN - len(report))
+
+
+def maxwell_take_messages(stream):
+    """Remove and return every complete message at the front of `stream`."""
+    messages = []
+    while len(stream) >= 4:
+        if stream[0] != 0x05:
+            del stream[0]  # out of sync; skip a byte and look for the next marker
+            continue
+        size = 4 + (stream[2] | (stream[3] << 8))
+        if len(stream) < size:
+            break  # rest of this message is still on its way
+        messages.append(stream[:size])
+        del stream[:size]
+    return messages
+
+
+def probe_audeze_maxwell(h, emit):
+    report = maxwell_battery_report()
+    emit("  request : Audeze Maxwell battery  D6 0C 00")
+    emit(f"            {bytes_hex(report)}")
+    for attempt in range(1, MAXWELL_ATTEMPTS + 1):
+        try:
+            written = h.write(report)
+        except Exception as e:  # noqa: BLE001
+            emit(f"    write failed: {e}")
+            return
+        if written is None or written < 0:
+            emit("    this collection rejected the write")
+            return
+        emit(f"    attempt {attempt}: wrote {written} bytes; polling input report 0x07...")
+        stream = []
+        deadline = time.time() + MAXWELL_WAIT_S
+        while time.time() < deadline:
+            time.sleep(MAXWELL_POLL_S)
+            try:
+                data = list(h.get_input_report(MAXWELL_IN_ID, MAXWELL_REPORT_LEN))
+            except Exception as e:  # noqa: BLE001
+                emit(f"    get_input_report failed: {e}")
+                return
+            if len(data) < 3 or data[1] == 0:
+                continue  # nothing new yet
+            emit(f"    in    : {bytes_hex(data[:3 + data[1]])}")
+            stream += data[3:3 + data[1]]
+            for msg in maxwell_take_messages(stream):
+                kind = msg[1]
+                is_battery = len(msg) >= 6 and msg[4] == 0xD6 and msg[5] == 0x0C
+                emit(f"    msg   : {bytes_hex(msg)}")
+                if is_battery and kind == 0x5B and len(msg) > 6 and msg[6] != 0x00:
+                    emit(f"    result: headset refused the request (status 0x{msg[6]:02x}).")
+                    return
+                if is_battery and kind == 0x5D and len(msg) > 8:
+                    emit(f"    result: battery = {min(msg[8], 100)}%")
+                    return
+        emit("    (no battery result yet)")
+    emit("    No result. Is the headset switched on? If the Audeze app is open, close it and try again.")
 
 
 def _import_hid():
@@ -213,6 +308,12 @@ def probe(hid, vid, pid, out_lines):
         emit("")
         emit(f"--- collection {idx}: usage_page={hx(d['usage_page'])} "
              f"usage={hx(d['usage'])} interface={d.get('interface_number')} ---")
+        # Protocols that name a collection are only sent to that one, never to
+        # the dongle's audio or media-key collections.
+        wanted = {r["usage_page"] for r in requests if "usage_page" in r}
+        if wanted and d["usage_page"] not in wanted:
+            emit("    skipped (not the collection this headset's protocol uses)")
+            continue
         try:
             h = hid.device()
             h.open_path(d["path"])
@@ -222,6 +323,9 @@ def probe(hid, vid, pid, out_lines):
         try:
             h.set_nonblocking(0)
             for req in requests:
+                if req.get("kind") == "audeze_maxwell":
+                    probe_audeze_maxwell(h, emit)
+                    continue
                 payload = list(req["report"]) + [0x00] * (req["write_len"] - len(req["report"]))
                 emit(f"  request : {req['label']}")
                 emit(f"            {bytes_hex(payload)}")

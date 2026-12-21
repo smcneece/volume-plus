@@ -7,6 +7,14 @@ Product page: https://marketplace.elgato.com/product/volume-eb2f8e95-7378-4b9f-9
 
 ## Unreleased
 
+## 1.4.0
+
+- New widget: **Stopwatch**. Press or tap to start and pause. On a dial, turn the knob while it is paused to reset (a dial's long press belongs to the keyboard); on a key, hold to reset. It shows minutes and seconds (hours once it passes an hour), with a bar that fills once per minute, and it keeps counting while you are on another Stream Deck page. Same accent color, background, and badges as the other widgets.
+- Volume+ now speaks **Spanish, German, French, Japanese, Korean, and Chinese (Simplified and Traditional)** when Stream Deck is set to one of those languages: widget names, settings, and on-screen words. These are machine-drafted translations and a native speaker has not reviewed them yet. Spot something that reads wrong? Open a Translation issue on this repo.
+
+## 1.3.0
+
+- **macOS support** (macOS 12 or later). Volume, Microphone, Clock, and Timer all work on a Mac, with the Caps Lock and Game Mode badges, and the Timer offers the built-in macOS alert sounds. The headset battery badge is Windows only for now; Mac support for it is next.
 - New widget: **Timer**. Turn the dial to set the time, press or tap to start and pause, hold to reset. When it runs out the display flashes and an alarm plays: pick one of the Windows alarm or ringtone sounds, or your own MP3 or WAV file, with its own volume and a Preview button. It keeps counting (and rings) while you are on another Stream Deck page.
 - New clock faces: **7-segment**, **14-segment**, and **Dot matrix**, lit-LED displays where the unlit segments stay visible as a faint ghost in your accent color. All three show seconds and an AM/PM indicator, and the 14-segment and dot-matrix faces add a date line spelled out in letters ("FRI SEP 5") that follows your Date setting.
 - Groundwork for other languages. Every widget name, setting, and on-screen word now comes from a per-language file, and the Clock writes dates the way your Stream Deck language does. Settings and labels are still English in this release: Spanish and Chinese drafts are in the repo waiting for native speakers to review them, and German, French, Japanese, and Korean are wanted. See [translations](https://github.com/smcneece/volume-plus/tree/main/translations).

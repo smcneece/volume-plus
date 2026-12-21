@@ -1,6 +1,6 @@
 {
 	"Name": "Volume+",
-	"Description": "A volume dial, a microphone control, a clock, and a timer for your Stream Deck touch display, each showing Caps Lock, Game Mode, and wireless headset battery status badges. A Volume Controller replacement for keyboards with a built-in Stream Deck, like the Corsair Galleon 100 SD, where the Caps Lock light is gone. Single-color theming and ten clock faces, including flip-clock, 7-segment, 14-segment, and dot-matrix LED styles. Windows only.",
+	"Description": "A volume dial, a microphone control, a clock, a timer, and a stopwatch for your Stream Deck touch display, each showing Caps Lock, Game Mode, and wireless headset battery status badges. A Volume Controller replacement for keyboards with a built-in Stream Deck, like the Corsair Galleon 100 SD, where the Caps Lock light is gone. Single-color theming and ten clock faces, including flip-clock, 7-segment, 14-segment, and dot-matrix LED styles. For Windows and macOS.",
 	"com.megacity.volumeplus.dial": {
 		"Name": "Volume",
 		"Tooltip": "Adjust an output device's volume, with a Caps Lock badge on the touch display.",
@@ -46,6 +46,18 @@
 			}
 		}
 	},
+	"com.megacity.volumeplus.stopwatch": {
+		"Name": "Stopwatch",
+		"Tooltip": "A stopwatch for the touch display, with Caps Lock and Game Mode badges.",
+		"Encoder": {
+			"TriggerDescription": {
+				"Rotate": "Reset (when paused)",
+				"Push": "Start / pause",
+				"Touch": "Start / pause",
+				"LongTouch": "Reset"
+			}
+		}
+	},
 	"Localization": {
 		"common": {
 			"muted": "Muted",
@@ -86,6 +98,7 @@
 			"sound": "Sound",
 			"groupAlarms": "Windows alarms",
 			"groupRingtones": "Windows ringtones",
+			"groupMacSounds": "macOS sounds",
 			"file": "File",
 			"playback": "Playback",
 			"repeat": "Repeat until dismissed",
@@ -121,6 +134,10 @@
 			"repeatHelp": "Repeats stop on their own after a minute.",
 			"preview": "Preview"
 		},
+		"stopwatch": {
+			"caption": "Stopwatch",
+			"controlsHelp": "Press or tap to start and pause. While paused, turn the knob to reset. On a key, hold to reset."
+		},
 		"badges": {
 			"label": "Badges",
 			"capsLock": "Caps Lock",
@@ -131,7 +148,8 @@
 			"off": "Off",
 			"headsetHelp": "Shows a wireless headset's charge %.",
 			"gameModeHelp": "Auto shows it when a Corsair “Game Mode” action is on a Stream Deck page.",
-			"headsetDetected": "{name} detected."
+			"headsetDetected": "{name} detected.",
+			"headsetWindowsOnly": "Windows only for now; Mac support is coming."
 		},
 		"clock": {
 			"face": "Face",

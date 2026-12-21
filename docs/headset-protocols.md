@@ -132,6 +132,26 @@ Cloud 3 and plain wired Corsair headsets have no wireless battery telemetry.
 
 ---
 
+## Audeze Maxwell / Maxwell 2: in progress (probe tool only, not in the plugin yet)
+
+Vendor `0x3329`. Unlike the others, the reply isn't read back directly: the
+dongle has to be polled with HID *get input report*.
+
+| Field | Value |
+| --- | --- |
+| Product IDs | Maxwell: `0x4B19`, `0x4B18` (Xbox dongle), `0x4B1E` (Xbox, wired USB). Maxwell 2: `0x4B29`, `0x4B28` (Xbox), `0x4BA9` (ANC) |
+| HID collection | usage page `0xFF13`, usage `0x01` |
+| Output report | 62 bytes: `06 <fragment length> 80 <fragment>`, zero padded. `0x80` routes to the headset through the dongle |
+| Input report | id `0x07`, 62 bytes, same layout. Fragment length `0` means nothing new yet; poll every ~50 ms |
+| Message framing | fragments join into messages `05 <type> <body length, 2 bytes little-endian> <body>`. Type `5A` request, `5B` acknowledgement, `5D` result |
+| Battery request | message `05 5A 03 00 D6 0C 00` |
+| Reply | ack `05 5B 03 00 D6 0C <status>` (`00` = ok), then result `05 5D 05 00 D6 0C 00 00 <percent>`. No reply means the headset is off |
+
+The Audeze HQ app polls the same dongle about once a second and can take a reply
+meant for someone else, so close it while probing.
+
+---
+
 ## Not yet implemented
 
 - **SteelSeries Arctis Nova 7** — request `06 18` padded to 64 bytes; battery

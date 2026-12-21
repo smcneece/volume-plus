@@ -25,17 +25,24 @@ progress right now.
   step you set, press or tap to mute. Works on a plain key too.
 - **Microphone**: the same control for an input device. Turn to set your mic
   level, press or tap to mute.
-- **Clock**: several faces (big digital, digital + date, analog, minimal
-  analog, analog + digital, day-progress ring, flip clock). 12/24-hour,
-  seconds, date formats, any time zone, transparent or solid background.
+- **Clock**: ten faces (big digital, digital + date, analog, minimal analog,
+  analog + digital, day-progress ring, flip clock, and 7-segment, 14-segment,
+  and dot-matrix LED styles). 12/24-hour, seconds, date formats, any time
+  zone, transparent or solid background.
+- **Timer**: turn to set, press to start or pause, hold to reset. When it runs
+  out the display flashes and an alarm plays: a built-in Windows or macOS
+  sound, or your own MP3 or WAV. Keeps counting while you're on another page.
+- **Stopwatch**: press or tap to start and pause. On a dial, turn the knob
+  while paused to reset; on a key, hold to reset. Minutes and seconds, with a
+  bar that fills each minute. Keeps counting while you're on another page.
 
 Every widget can show up to three status badges:
 
-- **Caps Lock**: read the same way any Windows app reads keyboard state.
+- **Caps Lock**: read the same way any app reads keyboard state.
 - **Game Mode**: reflects a Corsair "Game Mode" Stream Deck action's on/off
   state (needs that action somewhere on a page; nothing to configure otherwise).
 - **Headset battery**: a wireless headset's charge %, over raw HID, no vendor
-  software. See the table below.
+  software. Windows only for now (see the table below).
 
 More widgets are on the way; the Unreleased section of
 [CHANGELOG.md](CHANGELOG.md) shows what's coming next. The Marketplace listing
@@ -43,8 +50,9 @@ is the source of truth for what's shipping right now.
 
 ## Headset battery: supported devices
 
-Autodetected, no need to pick your headset from a list. The plugin's settings
-panel shows which headset it currently sees.
+Windows only for now (Mac support is in progress). Autodetected, no need to
+pick your headset from a list. The plugin's settings panel shows which headset
+it currently sees.
 
 | Headset | Status |
 | --- | --- |
@@ -77,7 +85,7 @@ new we work out, we aim to contribute back.
 
 Volume+ does not phone home. No telemetry, no analytics, no network requests.
 
-- **Caps Lock / Num Lock state** is read with a standard Windows call, the same
+- **Caps Lock state** is read with a standard Windows or macOS call, the same
   one any application can make. Volume+ does not intercept or log keystrokes.
 - **Headset battery** is a single small HID message to the headset's own USB
   dongle. Nothing is written to the keyboard.
@@ -107,27 +115,27 @@ is on. No Corsair action, no badge.
 
 **Does it work on a regular Stream Deck / Stream Deck + / MK.2 / XL / Neo?**
 Yes. The dial interactions use an encoder where one exists; on plain keys the
-same widgets render as a key image. Volume+ itself is Windows-only for now
-(see below).
+same widgets render as a key image.
 
 **macOS?**
-Planned, as a free update. Much of the plugin is already written to be
-cross-platform, but the volume, microphone, and Caps Lock parts need Mac
-versions before it can be offered on macOS.
+Yes, from version 1.3 (macOS 12 or later). Volume, Microphone, Clock, Timer,
+and the Caps Lock and Game Mode badges all work on a Mac. The headset battery
+badge is Windows only for now; Mac support for it is being worked on.
 
 ## Languages
 
-Volume+ is English today and set up for all eight languages Stream Deck
-supports. Spanish and Chinese drafts need a native speaker's review, and
-German, French, Japanese, and Korean are wanted. No coding needed: see
-[translations/](translations/).
+From version 1.4, Volume+ follows Stream Deck's language: Spanish, German,
+French, Japanese, Korean, and Chinese (Simplified and Traditional), with
+English everywhere else. The translations are machine-drafted and no native
+speaker has reviewed them yet, so if something reads wrong, please say so. No
+coding needed: see [translations/](translations/).
 
 ## Reporting an issue
 
 Use [the issue templates](../../issues/new/choose). Helpful details:
 
-- Windows version, Stream Deck app version, Volume+ version.
-- Which widget (Volume / Clock) and whether it's on a dial or a key.
+- Windows or macOS version, Stream Deck app version, Volume+ version.
+- Which widget (Volume / Microphone / Clock / Timer / Stopwatch) and whether it's on a dial or a key.
 - For a headset: exact model, and confirm it's on the USB dongle.
 - What you expected vs. what happened. A screenshot of the widget helps.
 

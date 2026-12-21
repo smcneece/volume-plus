@@ -1,0 +1,188 @@
+{
+	"Name": "Volume+",
+	"Description": "Stream Deck のタッチディスプレイ用の音量ダイヤル、マイクコントロール、時計、タイマー、ストップウォッチ。それぞれに Caps Lock、ゲームモード、ワイヤレスヘッドセットのバッテリー状態のバッジを表示できます。Corsair Galleon 100 SD のように Stream Deck を内蔵し、Caps Lock ランプがないキーボード向けの Volume Controller 代替です。単色テーマと、フリップクロック、7セグメント、14セグメント、ドットマトリクスの LED スタイルを含む10種類の文字盤に対応。Windows と macOS で使えます。",
+	"com.megacity.volumeplus.dial": {
+		"Name": "音量",
+		"Tooltip": "出力デバイスの音量を調整します。タッチディスプレイに Caps Lock バッジを表示します。",
+		"Encoder": {
+			"TriggerDescription": {
+				"Rotate": "音量を調整",
+				"Push": "ミュート / ミュート解除",
+				"Touch": "ミュート / ミュート解除"
+			}
+		}
+	},
+	"com.megacity.volumeplus.mic": {
+		"Name": "マイク",
+		"Tooltip": "入力デバイスの音量を調整します。Caps Lock とゲームモードのバッジを表示します。",
+		"Encoder": {
+			"TriggerDescription": {
+				"Rotate": "マイク音量を調整",
+				"Push": "ミュート / ミュート解除",
+				"Touch": "ミュート / ミュート解除"
+			}
+		}
+	},
+	"com.megacity.volumeplus.clock": {
+		"Name": "時計",
+		"Tooltip": "タッチディスプレイ用の時計です。Caps Lock とゲームモードのバッジを表示します。",
+		"Encoder": {
+			"TriggerDescription": {
+				"Rotate": "文字盤を変更",
+				"Push": "12 / 24時間表示を切替",
+				"Touch": "12 / 24時間表示を切替"
+			}
+		}
+	},
+	"com.megacity.volumeplus.timer": {
+		"Name": "タイマー",
+		"Tooltip": "アラーム音付きのカウントダウンタイマーです。Caps Lock とゲームモードのバッジを表示します。",
+		"Encoder": {
+			"TriggerDescription": {
+				"Rotate": "時間を設定",
+				"Push": "開始 / 一時停止（長押し：リセット）",
+				"Touch": "開始 / 一時停止",
+				"LongTouch": "リセット"
+			}
+		}
+	},
+	"com.megacity.volumeplus.stopwatch": {
+		"Name": "ストップウォッチ",
+		"Tooltip": "タッチディスプレイ用のストップウォッチです。Caps Lock とゲームモードのバッジを表示します。",
+		"Encoder": {
+			"TriggerDescription": {
+				"Rotate": "リセット（一時停止中）",
+				"Push": "開始 / 一時停止",
+				"Touch": "開始 / 一時停止",
+				"LongTouch": "リセット"
+			}
+		}
+	},
+	"Localization": {
+		"common": {
+			"muted": "ミュート中",
+			"mutedCaps": "ミュート",
+			"defaultDevice": "既定のデバイス",
+			"device": "デバイス",
+			"action": "アクション",
+			"stepSize": "ステップ幅",
+			"color": "色",
+			"refreshRate": "更新間隔",
+			"refreshFast": "高速 (0.25秒)",
+			"refreshNormal": "標準 (0.5秒)",
+			"refreshRelaxed": "低速 (1秒)",
+			"refreshSaver": "省電力 (2秒)",
+			"background": "背景",
+			"none": "なし",
+			"transparent": "透明",
+			"solidDark": "ダーク（単色）",
+			"backgroundHelp": "「透明」にすると、キーの背景画像が透けて見えます。",
+			"volume": "音量"
+		},
+		"volume": {
+			"defaultTitle": "音量",
+			"action": "出力音量を調整"
+		},
+		"mic": {
+			"defaultTitle": "マイク",
+			"defaultDevice": "既定のマイク",
+			"action": "入力音量を調整"
+		},
+		"timer": {
+			"caption": "タイマー",
+			"paused": "一時停止中",
+			"timesUp": "時間です！",
+			"duration": "時間",
+			"dialStep": "ダイヤルの刻み",
+			"controls": "操作",
+			"sound": "サウンド",
+			"groupAlarms": "Windows のアラーム",
+			"groupRingtones": "Windows の着信音",
+			"groupMacSounds": "macOS のサウンド",
+			"file": "ファイル",
+			"playback": "再生",
+			"repeat": "止めるまで繰り返す",
+			"step5s": "5秒",
+			"step10s": "10秒",
+			"step30s": "30秒",
+			"step1m": "1分",
+			"step5m": "5分",
+			"alarm1": "アラーム 1",
+			"alarm2": "アラーム 2",
+			"alarm3": "アラーム 3",
+			"alarm4": "アラーム 4",
+			"alarm5": "アラーム 5",
+			"alarm6": "アラーム 6",
+			"alarm7": "アラーム 7",
+			"alarm8": "アラーム 8",
+			"alarm9": "アラーム 9",
+			"alarm10": "アラーム 10",
+			"ring1": "着信音 1",
+			"ring2": "着信音 2",
+			"ring3": "着信音 3",
+			"ring4": "着信音 4",
+			"ring5": "着信音 5",
+			"ring6": "着信音 6",
+			"ring7": "着信音 7",
+			"ring8": "着信音 8",
+			"ring9": "着信音 9",
+			"ring10": "着信音 10",
+			"customFile": "自分のファイル…",
+			"durationHelp": "分 (5)、M:SS、または H:MM:SS。ダイヤルの場合は、ノブを回して設定します。",
+			"controlsHelp": "押すかタップすると開始・一時停止します。長押しでリセットします。鳴っているときにもう一度押すと止まります。",
+			"fileHelp": "MP3 または WAV ファイル。",
+			"repeatHelp": "繰り返しは1分後に自動で止まります。",
+			"preview": "試聴"
+		},
+		"stopwatch": {
+			"caption": "ストップウォッチ",
+			"controlsHelp": "押すかタップすると開始・一時停止します。一時停止中にノブを回すとリセットします。キーでは長押しでリセットします。"
+		},
+		"badges": {
+			"label": "バッジ",
+			"capsLock": "Caps Lock",
+			"headsetBattery": "ヘッドセットのバッテリー",
+			"gameMode": "ゲームモード",
+			"auto": "自動",
+			"always": "常に表示",
+			"off": "オフ",
+			"headsetHelp": "ワイヤレスヘッドセットの充電残量 (%) を表示します。",
+			"gameModeHelp": "「自動」では、Corsair の「Game Mode」アクションが Stream Deck のページにあるときに表示します。",
+			"headsetDetected": "{name} を検出しました。",
+			"headsetWindowsOnly": "現在は Windows のみ対応です。Mac 対応は近日中に追加予定です。"
+		},
+		"clock": {
+			"face": "文字盤",
+			"groupDigital": "デジタル",
+			"groupAnalog": "アナログ",
+			"format": "形式",
+			"hour24": "24時間制",
+			"seconds": "秒",
+			"date": "日付",
+			"timeZone": "タイムゾーン",
+			"timeZonePlaceholder": "このコンピューター",
+			"secondHand": "秒針",
+			"cardColor": "カードの色",
+			"faceBig": "ビッグ",
+			"faceBigDate": "ビッグ + 日付",
+			"faceDayRing": "デイリング",
+			"faceFlip": "フリップクロック",
+			"faceSeg7": "7セグメント",
+			"faceSeg14": "14セグメント",
+			"faceDotMatrix": "ドットマトリクス",
+			"faceClassic": "クラシック",
+			"faceMinimal": "ミニマル",
+			"faceAnalogDigital": "+ デジタル",
+			"dateDow": "月",
+			"dateDowMd": "1月5日(月)",
+			"dateMd": "1月5日",
+			"dateMdy": "2026年1月5日",
+			"dateDmy": "2026/01/05",
+			"faceHelp": "ダイヤルの場合は、ノブを回して文字盤を切り替えます。",
+			"dateHelp": "「ビッグ + 日付」「14セグメント」「ドットマトリクス」「+ デジタル」の文字盤で使われます。",
+			"timeZoneHelp": "IANA 名で指定します（America/New_York、Europe/London、Asia/Tokyo、UTC など）。空欄にするとこのコンピューターのタイムゾーンを使います。ダイヤルでは都市名もキャプションとして表示されます（タイトルを入力すると置き換えられます）。",
+			"secondHandHelp": "秒表示がオンのアナログ文字盤で使います。アクセントカラーに合わせると単色の見た目になります。",
+			"cardColorHelp": "フリップクロック文字盤のカードの背景色です。上の「色」は数字の色です。"
+		}
+	}
+}

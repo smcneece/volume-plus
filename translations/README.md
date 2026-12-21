@@ -12,12 +12,13 @@ languages, you can help, and you don't need to own Volume+ or know how to code.
 | Spanish | `es.json` | 🧪 Draft, needs a native speaker's review |
 | Chinese (Simplified) | `zh_CN.json` | 🧪 Draft, needs a native speaker's review |
 | Chinese (Traditional) | `zh_TW.json` | 🧪 Draft, needs a native speaker's review |
-| German | `de.json` | Wanted |
-| French | `fr.json` | Wanted |
-| Japanese | `ja.json` | Wanted |
-| Korean | `ko.json` | Wanted |
+| German | `de.json` | 🧪 Draft, needs a native speaker's review |
+| French | `fr.json` | 🧪 Draft, needs a native speaker's review |
+| Japanese | `ja.json` | 🧪 Draft, needs a native speaker's review |
+| Korean | `ko.json` | 🧪 Draft, needs a native speaker's review |
 
-The drafts were machine-assisted. They are probably understandable, but a
+The drafts were machine-assisted and ship in Volume+ 1.4 as they are, so your
+corrections go into the next update. They are probably understandable, but a
 native speaker will spot wording that sounds unnatural or doesn't match what
 Windows and Stream Deck call things in that language. Reviews are as valuable
 as new translations.

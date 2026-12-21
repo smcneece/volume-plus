@@ -41,7 +41,10 @@ Read this next to `en.json`. Keys are grouped the same way as in the file.
 - `step5s` … `step5m`: how much one click of the dial changes the time.
 - `alarm1` … `alarm10`, `ring1` … `ring10`: the alarm and ringtone sounds that
   come with Windows. Use the words Windows uses for them in your language.
-- `groupAlarms`, `groupRingtones`: headings in the sound list.
+- `groupAlarms`, `groupRingtones`: headings in the sound list (Windows).
+- `groupMacSounds`: heading in the sound list on a Mac, above Apple's built-in
+  alert sounds (Basso, Glass, Sosumi...). The sound names themselves are not
+  translated.
 - `repeat`: the sound keeps repeating until the user presses the dial.
 - `durationHelp`: keep `M:SS` and `H:MM:SS` as they are.
 
@@ -53,6 +56,8 @@ Badges are small status icons on every widget.
 - `headsetBattery`: a wireless headset's battery level.
 - `gameMode`: shows whether Corsair's "Game Mode" is on.
 - `auto`, `always`, `off`: when the Game Mode badge is shown.
+- `headsetWindowsOnly`: shown on a Mac, where the headset badge isn't
+  available yet.
 - `headsetDetected`: keep `{name}` exactly; it becomes the headset's name,
   e.g. "SteelSeries Arctis 7 detected."
 - `gameModeHelp`: keep "Game Mode" in quotes and in English (it's the name of
