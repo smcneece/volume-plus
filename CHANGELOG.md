@@ -7,6 +7,10 @@ Product page: https://marketplace.elgato.com/product/volume-eb2f8e95-7378-4b9f-9
 
 ## Unreleased
 
+- New **Num Lock badge** (Windows), for keyboards without lock lights. Turn it on in any widget's Badges row; it sits to the left of the Caps Lock badge. Off by default, so nothing changes unless you want it. Thanks to @JesusPwnsYa for the idea (#6).
+- Headset battery: **Audeze Maxwell** support (USB dongle, Windows). Thanks to @JesusPwnsYa for testing it on a real headset (#4). The Maxwell 2 uses the same protocol and is included as a beta.
+- German has been reviewed and corrected by a native speaker, thanks to @JesusPwnsYa (#5).
+
 ## 1.4.0
 
 - New widget: **Stopwatch**. Press or tap to start and pause. On a dial, turn the knob while it is paused to reset (a dial's long press belongs to the keyboard); on a key, hold to reset. It shows minutes and seconds (hours once it passes an hour), with a bar that fills once per minute, and it keeps counting while you are on another Stream Deck page. Same accent color, background, and badges as the other widgets.

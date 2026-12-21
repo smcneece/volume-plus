@@ -141,6 +141,7 @@
 		"badges": {
 			"label": "徽章",
 			"capsLock": "大寫鎖定",
+			"numLock": "數字鎖定",
 			"headsetBattery": "耳機電量",
 			"gameMode": "遊戲模式",
 			"auto": "自動",

@@ -141,6 +141,7 @@
 		"badges": {
 			"label": "Indicadores",
 			"capsLock": "Bloq Mayús",
+			"numLock": "Bloq Num",
 			"headsetBattery": "Batería de auriculares",
 			"gameMode": "Modo de juego",
 			"auto": "Automático",

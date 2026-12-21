@@ -141,6 +141,7 @@
 		"badges": {
 			"label": "Badges",
 			"capsLock": "Caps Lock",
+			"numLock": "Num Lock",
 			"headsetBattery": "Headset Battery",
 			"gameMode": "Game Mode",
 			"auto": "Auto",

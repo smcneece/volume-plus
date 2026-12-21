@@ -12,7 +12,7 @@ languages, you can help, and you don't need to own Volume+ or know how to code.
 | Spanish | `es.json` | 🧪 Draft, needs a native speaker's review |
 | Chinese (Simplified) | `zh_CN.json` | 🧪 Draft, needs a native speaker's review |
 | Chinese (Traditional) | `zh_TW.json` | 🧪 Draft, needs a native speaker's review |
-| German | `de.json` | 🧪 Draft, needs a native speaker's review |
+| German | `de.json` | ✅ Reviewed by a native speaker (thanks @JesusPwnsYa), ships in the next update |
 | French | `fr.json` | 🧪 Draft, needs a native speaker's review |
 | Japanese | `ja.json` | 🧪 Draft, needs a native speaker's review |
 | Korean | `ko.json` | 🧪 Draft, needs a native speaker's review |

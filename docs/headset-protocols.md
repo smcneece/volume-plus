@@ -132,9 +132,9 @@ Cloud 3 and plain wired Corsair headsets have no wireless battery telemetry.
 
 ---
 
-## Audeze Maxwell / Maxwell 2: in progress (probe tool only, not in the plugin yet)
+## Audeze Maxwell: Verified (Maxwell 2: Beta)
 
-Vendor `0x3329`. Unlike the others, the reply isn't read back directly: the
+Vendor `0x3329`. Confirmed on a Maxwell (Xbox version, `0x4B19`) in issue #4: 72% read, 72% in Audeze HQ. Unlike the others, the reply isn't read back directly: the
 dongle has to be polled with HID *get input report*.
 
 | Field | Value |

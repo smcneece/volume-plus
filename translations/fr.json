@@ -141,6 +141,7 @@
 		"badges": {
 			"label": "Indicateurs",
 			"capsLock": "Verr. Maj",
+			"numLock": "Verr Num",
 			"headsetBattery": "Batterie du casque",
 			"gameMode": "Mode jeu",
 			"auto": "Automatique",

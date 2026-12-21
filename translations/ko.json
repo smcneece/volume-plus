@@ -141,6 +141,7 @@
 		"badges": {
 			"label": "배지",
 			"capsLock": "Caps Lock",
+			"numLock": "Num Lock",
 			"headsetBattery": "헤드셋 배터리",
 			"gameMode": "게임 모드",
 			"auto": "자동",

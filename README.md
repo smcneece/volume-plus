@@ -61,6 +61,8 @@ it currently sees.
 | HyperX Cloud Flight Wireless | 🧪 Beta |
 | HyperX Cloud II Wireless (HP-branded and Kingston-branded) | 🧪 Beta |
 | HyperX Cloud Alpha Wireless | 🧪 Beta |
+| Audeze Maxwell (PC/PlayStation and Xbox versions) | ✅ Confirmed on hardware, arrives in the next update |
+| Audeze Maxwell 2 | 🧪 Beta, arrives in the next update |
 
 **Beta** means the protocol is implemented from public documentation but nobody
 has confirmed it on the actual headset yet. Beta profiles ship **disabled** and
@@ -126,9 +128,10 @@ badge is Windows only for now; Mac support for it is being worked on.
 
 From version 1.4, Volume+ follows Stream Deck's language: Spanish, German,
 French, Japanese, Korean, and Chinese (Simplified and Traditional), with
-English everywhere else. The translations are machine-drafted and no native
-speaker has reviewed them yet, so if something reads wrong, please say so. No
-coding needed: see [translations/](translations/).
+English everywhere else. The translations started as machine drafts. German has
+now been reviewed by a native speaker (the reviewed text ships in the next
+update); the others are still waiting for one, so if something reads wrong,
+please say so. No coding needed: see [translations/](translations/).
 
 ## Reporting an issue
 
