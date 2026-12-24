@@ -3,7 +3,7 @@
 	"Description": "Ein Lautstärkeregler, Mikrofonregler, Uhr, Stoppuhr und Timer, mit Indikatoren für die Feststelltaste, Game Mode und die Batterieladung von kabellosen Headsets. Ein Lautstärkeregler-Ersatz für Tastaturen mit integriertem Stream Deck, wie die Corsair Galleon 100 SD, welche keinen integrierten Feststelltasten-Indikator hat. Separate Farbeinstellungen, mit Fallblattuhr, 7-Segment, 14-Segment, Punktmatrix LED Stilen. Für Windows und macOS.",
 	"com.megacity.volumeplus.dial": {
 		"Name": "Lautstärke",
-		"Tooltip": "Regel die Lautstärke eines Ausgabegerätes, mit Indikatoren für die Feststelltaste, Game Mode und die Batterieladung des Headset.",
+		"Tooltip": "Regel die Lautstärke eines Ausgabegerätes, mit Indikatoren für die Feststelltaste, Num-Taste, Game Mode und die Batterieladung des Headset.",
 		"Encoder": {
 			"TriggerDescription": {
 				"Rotate": "Lautst. regeln",
@@ -14,7 +14,7 @@
 	},
 	"com.megacity.volumeplus.mic": {
 		"Name": "Mikrofon",
-		"Tooltip": "Regel die Lautstärke eines Eingangsgerätes, mit Indikatoren für die Feststelltaste, Game Mode und die Batterieladung des Headset.",
+		"Tooltip": "Regel die Lautstärke eines Eingangsgerätes, mit Indikatoren für die Feststelltaste, Num-Taste, Game Mode und die Batterieladung des Headset.",
 		"Encoder": {
 			"TriggerDescription": {
 				"Rotate": "Lautst. regeln",
@@ -25,7 +25,7 @@
 	},
 	"com.megacity.volumeplus.clock": {
 		"Name": "Uhr",
-		"Tooltip": "Eine Uhr für das Bedienelement mit Anzeige(Touch/Regler/Knopf), mit Indikatoren für die Feststelltaste, Game Mode und die Batterieladung des Headset.",
+		"Tooltip": "Eine Uhr für das Bedienelement mit Anzeige(Touch/Regler/Knopf), mit Indikatoren für die Feststelltaste, Num-Taste, Game Mode und die Batterieladung des Headset.",
 		"Encoder": {
 			"TriggerDescription": {
 				"Rotate": "Ändere Uhrenblatt",
@@ -36,7 +36,7 @@
 	},
 	"com.megacity.volumeplus.timer": {
 		"Name": "Timer",
-		"Tooltip": "Ein runterzählender Timer mit Alarmton und Blinklicht, mit Indikatoren für die Feststelltaste, Game Mode und die Batterieladung des Headset.",
+		"Tooltip": "Ein runterzählender Timer mit Alarmton und Blinklicht, mit Indikatoren für die Feststelltaste, Num-Taste, Game Mode und die Batterieladung des Headset.",
 		"Encoder": {
 			"TriggerDescription": {
 				"Rotate": "Zeit einstellen",
@@ -48,7 +48,7 @@
 	},
 	"com.megacity.volumeplus.stopwatch": {
 		"Name": "Stoppuhr",
-		"Tooltip": "Eine Stoppuhr, mit Indikatoren für die Feststelltaste, Game Mode und die Batterieladung des Headset.",
+		"Tooltip": "Eine Stoppuhr, mit Indikatoren für die Feststelltaste, Num-Taste, Game Mode und die Batterieladung des Headset.",
 		"Encoder": {
 			"TriggerDescription": {
 				"Rotate": "Zurücksetzen (bei Pause)",
@@ -141,14 +141,14 @@
 		"badges": {
 			"label": "Indikatoren",
 			"capsLock": "Feststelltaste",
-			"numLock": "Num Lock",
+			"numLock": "Num-Taste",
 			"headsetBattery": "Headset Batterie",
 			"gameMode": "Game Mode",
 			"auto": "Automatisch",
 			"always": "Immer",
 			"off": "Aus",
 			"headsetHelp": "Zeigt den Batteriestand eines Headsets in %.",
-			"gameModeHelp": "Zeigt es automatisch wenn eine “Game Mode” Aktion auf einer Stream deck Seite ist.",
+			"gameModeHelp": "Zeigt es automatisch wenn eine “Game Mode” Aktion auf einer Stream Deck Seite ist.",
 			"headsetDetected": "{name} erkannt.",
 			"headsetWindowsOnly": "Vorerst nur unter Windows; Mac-Unterstützung folgt."
 		},
@@ -181,7 +181,7 @@
 			"dateDmy": "05.01.2026",
 			"faceHelp": "Auf einem Regler, den Knauf drehen um das Blatt zu wechseln.",
 			"dateHelp": "Wird von den \"Groß mit Datum\", \"14-Segment\", \"Punkt Matrix\" und \"+ Digital\" Blättern genutzt.",
-			"timeZoneHelp": "Ein IANA-Name: America/New_York, Europe/London, Asia/Tokyo, UTC. Leer nutzt die Zeitzone des PC. Auf einem Regler wird die Stadt eingeblendet (Setze einen Titel um diese zu Überschreiben).",
+			"timeZoneHelp": "Ein IANA-Name: America/New_York, Europe/London, Asia/Tokyo, UTC. Leer(Keine Eingabe) nutzt die Zeitzone des PC. Auf einem Regler wird die Stadt eingeblendet. (Setze einen Titel um diese zu überschreiben.)",
 			"secondHandHelp": "Analoguhr mit Sekundenzeiger. Ändere es zu der Blattfarbe für eine einfarbige Uhr.",
 			"cardColorHelp": "Die Hintergrundfarbe der Fallblätter. Die obere Farbe ist die der Ziffern."
 		}
